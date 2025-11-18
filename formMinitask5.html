@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="survey untuk mengetahui persentase perokok dan brand rokok yang digunakan">
+    <title>Minitask5</title>
+</head>
+<body>
+    <a href="./index.html">Home</a>
+    <div>Form Survey Perokok</div>
+    <div>
+        <form id="surveyForm">
+            <label for="nama">Nama</label>
+            <input type="text" name="nama" id="nama" placeholder="Masukan Nama">
+            <br />
+            <label for="umur">umur</label>
+            <input type="number" name="umur" id="umur">
+            <br />
+            <label for="jenisKelamin">Jenis Kelamin</label>
+            <div>
+                <input type="radio" name="gender" id="lk">
+            <label for="lk">L</label>
+            </div>
+            <div>
+                <input type="radio" name="gender" id="pr">
+            <label for="pr">P</label>
+            </div>
+            <br />
+            <label for="category">Apakah anda perokok?</label>
+                <select name="category" id="category">
+                    <option value="pilihan?" disabled selected>pilihan anda</option>
+                    <option value="ya">Ya</option>
+                    <option value="tidak">Tidak</option>
+                </select>
+            <br />
+            <label for="brandRokok">Brand Rokok Anda?</label>
+            <div>
+                <input type="checkbox" name="djarum" id="djarum">
+                <label for="djarum">Djarum</label>
+            </div>
+            <div>
+                <input type="checkbox" name="sampoerna" id="sampoerna">
+                <label for="sampoerna">Sampoerna</label>
+            </div>
+            <div>
+                <input type="checkbox" name="gudangGaram" id="gudangGaram">
+                <label for="gudangGaram">Gudang Garam</label>
+            </div>
+            <div>
+                <input type="checkbox" name="marlboro" id="marlboro">
+                <label for="marlboro">Marlboro</label>
+            </div>
+            <br />
+            <button type="submit">Submit</button>
+            <div>
+                <img
+                    src="https://i.pinimg.com/236x/02/8c/53/028c536daa32238c6f306d8ef39b8edb.jpg" 
+                    alt="foto coach justin">
+            </div>
+        </form>
+    </div>
+    <div align="center">
+        <a href="./tabelFormMinitask6.html">data survey</a>
+    </div>
+</body>
+</html>
